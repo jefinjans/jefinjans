@@ -12,6 +12,8 @@ I’ve used C, Python and MATLAB in coursework and technical projects. I’m cur
 
 **[SpendSense](https://github.com/jefinjans/SpendSense)** — Offline Android expense and budget tracker built with Expo, React Native, TypeScript and SQLite. [Android preview](https://github.com/jefinjans/SpendSense/releases/tag/v1.1.0-preview)
 
+**[FitPilot](https://github.com/jefinjans/FitPilot)** — Offline Android workout planner and training log, with weekly routines, exercise alternatives, progress tracking and local SQLite storage. [Android preview](https://github.com/jefinjans/FitPilot/releases/tag/v1.0.0-preview)
+
 **[MiniCore](https://github.com/jefinjans/MiniCore)** — Educational single-cycle 8-bit CPU in Verilog and SystemVerilog, with an instruction-set reference, nine testbenches and automated verification.
 
 **[Rajagiri-AutoNav](https://github.com/jefinjans/Rajagiri-AutoNav)** — CARLA campus driving simulator with custom OpenDRIVE roads, manual driving and a scripted route. I also contributed to the [ECE Beta2 team simulation and evidence](https://github.com/gilbert7545/Autonomous-vehicle/pull/1).
